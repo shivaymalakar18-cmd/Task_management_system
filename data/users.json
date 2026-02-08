@@ -1,0 +1,28 @@
+{
+    "9b216ee2": {
+        "id": "9b216ee2",
+        "username": "shivam",
+        "password": "7575",
+        "tasks": [
+            {
+                "id": 1,
+                "title": "java",
+                "description": "intro, access modifiers",
+                "status": "Completed"
+            }
+        ]
+    },
+    "fc732013": {
+        "id": "fc732013",
+        "username": "shivam",
+        "password": "7575",
+        "tasks": [
+            {
+                "id": 1,
+                "title": "python",
+                "description": "variables, dtypes",
+                "status": "Completed"
+            }
+        ]
+    }
+}
